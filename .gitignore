@@ -1,0 +1,5 @@
+out/
+.preview/
+.kit-201/
+node_modules/
+*.log
